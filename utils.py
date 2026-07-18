@@ -1,4 +1,2 @@
-def calculate_discount(price, customer_tier):
-    if customer_tier == "gold":
-        return price * 0.8
+def calculate_discount(price):
     return price * 0.9
